@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>엘티시스템 | 냉난방기 위생 혁신 프로그램</title>
+<style>
+  :root{
+    --primary:#e11d48;
+    --accent:#ef4444;
+    --ink:#0f172a;
+    --muted:#475569;
+    --bg:#ffffff;
+    --card:#ffffff;
+    --ring:#fecaca;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui, -apple-system, Segoe UI, Roboto, Noto Sans KR, Apple SD Gothic Neo, Malgun Gothic, sans-serif;}
+  img{max-width:100%;height:auto;display:block}
+  a{color:inherit;text-decoration:none}
+  .container{max-width:1100px;margin:0 auto;padding:24px}
+  .nav{position:sticky;top:0;background:#fff;border-bottom:1px solid #f1f5f9;z-index:50}
+  .nav-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 24px}
+  .brand{display:flex;align-items:center;gap:12px}
+  .brand img{width:40px;height:40px;border-radius:9999px}
+  .brand h1{font-size:18px;margin:0;font-weight:800;letter-spacing:0.5px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 18px;border-radius:12px;border:1px solid var(--accent);color:#fff;background:var(--accent);font-weight:700;box-shadow:0 8px 16px rgba(239,68,68,.2);transition:transform .12s ease, box-shadow .12s ease}
+  .btn:hover{transform:translateY(-1px);box-shadow:0 12px 22px rgba(239,68,68,.24)}
+  .btn.outline{background:#fff;color:var(--accent)}
+  .hero{padding:48px 24px 24px;display:grid;grid-template-columns:1.3fr 1fr;gap:28px;align-items:center}
+  .hero h2{font-size:36px;line-height:1.2;margin:0 0 10px;font-weight:900;letter-spacing:-0.3px}
+  .hero p{color:var(--muted);margin:0 0 20px}
+  .pill{display:inline-flex;align-items:center;gap:8px;border:1px dashed var(--accent);color:var(--accent);padding:6px 12px;border-radius:999px;font-weight:700;background:#fff}
+  .card{background:var(--card);border:1px solid #f1f5f9;border-radius:16px;padding:20px;box-shadow:0 6px 14px rgba(2,6,23,.04)}
+  .grid{display:grid;gap:18px}
+  @media (max-width: 900px){ .hero{grid-template-columns:1fr} }
+  .badge{display:inline-flex;align-items:center;gap:8px;padding:8px 12px;border-radius:999px;background:#fff;border:1px solid var(--ring);color:var(--accent);font-weight:800}
+  .highlight{border:2px solid var(--accent);background:#fff5f5;padding:16px;border-radius:14px}
+  .highlight strong{color:var(--accent)}
+  .table{width:100%;border-collapse:separate;border-spacing:0 8px}
+  .table thead th{font-size:12px;letter-spacing:1px;text-transform:uppercase;color:#64748b;text-align:left;padding:0 12px}
+  .table tbody tr{background:#fff;border:1px solid #e2e8f0}
+  .table td{padding:12px}
+  .table td:last-child{text-align:right;font-weight:800}
+  .stamp{border:3px solid var(--accent);border-radius:999px;padding:8px;display:inline-flex}
+  .section-title{margin:32px 0 8px;font-size:24px;font-weight:900;letter-spacing:-.2px}
+  .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:16px}
+  .footer{padding:28px;color:#64748b;text-align:center;border-top:1px solid #f1f5f9;margin-top:28px}
+  .letter{background:#fff;border:1px solid #e5e7eb;border-radius:16px;overflow:hidden}
+  .letter img{width:100%}
+</style>
+</head>
+<body>
+  <nav class="nav">
+    <div class="nav-inner container">
+      <div class="brand">
+        <img src="file:/mnt/data/4e375fc3-094f-40d1-93c1-068ac84b9aa1.jpg" alt="엘티시스템 로고" />
+        <h1>엘티시스템</h1>
+      </div>
+      <div class="cta">
+        <a href="#apply" class="btn">신청하기</a>
+        <a href="#contact" class="btn outline">문의하기</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="container hero">
+    <div>
+      <span class="pill">2025 냉난방기 위생 혁신 프로그램</span>
+      <h2>환자 안전과 병원 신뢰도를 동시에 높이는<br/>프리미엄 위생 케어</h2>
+      <p>고온 스팀 멸균 + 항균 코팅 동시 진행 · 시공 전/후 영상 제공 · 완료 스티커/인증서 발급으로 대외 신뢰도까지.</p>
+      <div class="cta">
+        <a class="btn" href="#benefits">혜택 보기</a>
+        <a class="btn outline" href="#price">가격 확인</a>
+      </div>
+    </div>
+    <div class="card grid">
+      <div class="badge">★ 특별 혜택 안내</div>
+      <div class="highlight">
+        <p style="margin:0;font-size:18px;font-weight:800;">전화 상담 및 <u>현장 방문 견적 시</u>, 표의 기준 금액에서 <strong>추가 할인</strong>이 적용됩니다!</p>
+        <p style="margin:6px 0 0;color:#334155;">현장 여건에 따라 <strong>1대당 최대 10,000원</strong> 추가 할인 가능 · 3대 이상 다량 신청 시 혜택 확대</p>
+      </div>
+      <div class="grid" style="grid-template-columns:1fr auto;align-items:center">
+        <div style="color:#64748b;">주관: 대한중소병원협회 | 시공: 엘티시스템</div>
+        <span class="stamp"><img alt="로고" src="file:/mnt/data/4e375fc3-094f-40d1-93c1-068ac84b9aa1.jpg" style="width:52px;height:52px;border-radius:999px;"></span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="benefits">
+      <h3 class="section-title">왜 엘티시스템인가?</h3>
+      <div class="grid" style="grid-template-columns:repeat(3,minmax(0,1fr));">
+        <div class="card">
+          <h4 style="margin:0 0 6px;">고온 스팀 멸균</h4>
+          <p style="margin:0;color:#64748b;">눈에 보이지 않는 곰팡이/세균까지 제거. 민감시설에 적합한 친환경 공정.</p>
+        </div>
+        <div class="card">
+          <h4 style="margin:0 0 6px;">항균 코팅 + 완료 스티커</h4>
+          <p style="margin:0;color:#64748b;">유효기간 안내 스티커/인증서로 환자·보호자 신뢰도 향상.</p>
+        </div>
+        <div class="card">
+          <h4 style="margin:0 0 6px;">Before/After 영상 제공</h4>
+          <p style="margin:0;color:#64748b;">시공 품질을 투명하게 공유. 내부 보고 및 감사 대응 용이.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="price">
+      <h3 class="section-title">공동구매 기준가</h3>
+      <div class="card">
+        <table class="table">
+          <thead>
+            <tr><th>품명</th><th>구분</th><th>기준 수량</th><th>공동구매 금액</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>시스템에어컨</td><td>4way·신설 2way</td><td>10대</td><td>70,000원</td></tr>
+            <tr><td>시스템에어컨</td><td>1way·기본 2way</td><td>10대</td><td>90,000원</td></tr>
+            <tr><td>스탠드</td><td>일반형</td><td>10대</td><td>90,000원</td></tr>
+            <tr><td>스탠드</td><td>4way형</td><td>10대</td><td>100,000원</td></tr>
+            <tr><td>천정형</td><td>일반형</td><td>10대</td><td>120,000원</td></tr>
+            <tr><td>천정형</td><td>고급형</td><td>10대</td><td>150,000원</td></tr>
+            <tr><td>벽걸이</td><td>소형</td><td>10대</td><td>60,000원</td></tr>
+            <tr><td>시스템에어컨</td><td>일본제품, FCU 등</td><td>10대</td><td>80,000원</td></tr>
+          </tbody>
+        </table>
+        <div class="highlight" style="margin-top:12px">
+          <strong>방문 견적 시 추가 할인 적용!</strong> 현장 조건 반영하여 1대당 최대 10,000원 할인 · 다량 신청 시 별도 협의.
+        </div>
+      </div>
+    </section>
+
+    <section id="letter">
+      <h3 class="section-title">공식 안내문</h3>
+      <div class="letter">
+        <img src="file:/mnt/data/3E58482C-EC8F-485F-86BC-9C66591864B0.jpeg" alt="대한중소병원협회 안내문 스캔" />
+      </div>
+    </section>
+
+    <section id="apply">
+      <h3 class="section-title">신청/문의</h3>
+      <div class="card">
+        <p style="margin:.2rem 0;color:#334155">아래 연락처로 병원명·주소·장비 수량을 알려주시면, 엘티시스템 담당 엔지니어가 <strong>현장 방문 견적</strong>을 진행합니다.</p>
+        <ul style="margin:8px 0 0 18px;color:#475569;">
+          <li>담당: 엘티시스템 노승태 대표 (📞 010-4010-5065 / ☎ 02-3365-8821)</li>
+          <li>이메일: ksmha@hanmail.net</li>
+          <li>진행 기간: 2025년 5월·7월(예정)</li>
+        </ul>
+        <div class="cta" style="margin-top:14px">
+          <a class="btn" href="tel:01040105065">전화 걸기</a>
+          <a class="btn outline" href="mailto:ksmha@hanmail.net?subject=%5B%EC%97%98%ED%8B%B0%EC%8B%9C%EC%8A%A4%ED%85%9C%5D%20%EB%83%89%EB%82%9C%EB%B0%A9%EA%B8%B0%20%EC%9C%84%EC%83%9D%20%ED%98%81%EC%8B%A0%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8%20%EC%8B%A0%EC%B2%AD">이메일 신청</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="contact">
+    © 2025 엘티시스템 · Korean Small &amp; Medium Hospital Association
+  </footer>
+</body>
+</html>
